@@ -15,7 +15,9 @@
 </head>
 <body>
 
-<img class="header-image" src="../images/SFC_Cover.jpg" alt="San Felipe Creek">
+<img class="header-image" id="seasonal-banner"
+     src="../images/SFC_Cover.jpg"
+     alt="San Felipe Creek">
   
   
   <h1 class="color:#2080ff;">San Felipe Creek</h1>
@@ -68,5 +70,35 @@
       <p><a href="author.html">About the Author</a></p>
 
     <p>This site is entirely hand-coded HTML by J.Owens. Which is why it may look a little wonky.</p>
+
+
+
+    <script>
+const month = new Date().getMonth();
+
+const seasonalBanners = {
+    winter: "../images/SFC_Winter.jpg",
+    spring: "../images/SFC_Spring.jpg",
+    summer: "../images/SFC_Summer.jpg",
+    fall:   "../images/SFC_Fall.jpg"
+};
+
+let banner;
+
+if (month >= 2 && month <= 4) {
+    banner = seasonalBanners.spring;
+}
+else if (month >= 5 && month <= 7) {
+    banner = seasonalBanners.summer;
+}
+else if (month >= 8 && month <= 10) {
+    banner = seasonalBanners.fall;
+}
+else {
+    banner = seasonalBanners.winter;
+}
+
+document.getElementById("seasonal-banner").src = banner;
+</script>
 </body>
 </html>
