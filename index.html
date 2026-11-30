@@ -85,16 +85,24 @@ const seasonalBanners = {
 
 let banner;
 
-if (month >= 2 && month <= 4) {
+if (month === 11) {
+    // December: Christmas banner
+    banner = seasonalBanners.christmas;
+}
+else if (month >= 2 && month <= 4) {
+    // March-May: Spring
     banner = seasonalBanners.spring;
 }
 else if (month >= 5 && month <= 7) {
+    // June-August: Summer
     banner = seasonalBanners.summer;
 }
 else if (month >= 8 && month <= 10) {
+    // September-November: Fall
     banner = seasonalBanners.fall;
 }
 else {
+    // January and February: Winter
     banner = seasonalBanners.winter;
 }
 
