@@ -68,10 +68,22 @@ p {
         padding: 4px;
     }
     
-img {
-max-width: 100%;
+.image-small {
+    width: 50%;
     height: auto;
-    display: block;
+    margin: 0 auto;
+}
+
+.image-medium {
+    width: 75%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.image-large {
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
 }
 
 ul {
